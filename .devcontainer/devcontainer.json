@@ -1,0 +1,10 @@
+{
+  "name": "halfframe-splitter",
+  "build": { "dockerfile": "Dockerfile" },
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}
